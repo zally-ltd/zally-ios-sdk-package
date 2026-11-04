@@ -14,8 +14,8 @@ let package = Package(
         .binaryTarget(
             name: "zally_sdk",
             url:
-                "https://github.com/zally-ltd/zally-ios-sdk-package/releases/download/3.2.0/zally-sdk-3.2.0.zip",
-            checksum: "4a3c4d8de350cc383b127469572e4c777eb4a619d29fd86cd7aa32d614cedbb5"
+                "https://github.com/zally-ltd/zally-ios-sdk-package/releases/download/3.3.0/zally-sdk-3.3.0.zip",
+            checksum: "139bed20e8f7ab747c5a85b472ce996a1579935fc55b5c6fa947727e7c718879"
         )
     ]
 )
